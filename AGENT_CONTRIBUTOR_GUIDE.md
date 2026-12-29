@@ -1,5 +1,7 @@
 # Agent Contributor Guide
 
+**Túnel Cloudflare exclusivo do Quant Online.** NUNCA use, altere ou interrompa o túnel ativo no PC para outro projeto. Use Cloudflare somente com recursos independentes, sem compartilhar configuração, credenciais, rotas, portas ou processos do Quant. Nunca encerre `cloudflared` pelo nome. Regra global em `00-global/regras-universais.md` no cofre compartilhado.
+
 This guide is for AI-assisted and automation-assisted contributors working on
 Vibe-Trading. It does not replace `CONTRIBUTING.md`, `SECURITY.md`, or the pull
 request template. It makes the repo's agent-facing safety and verification
